@@ -1,0 +1,15 @@
+my_list=['p','y','t','h','o','n']
+print(my_list[2:3])
+print(my_list[0:])
+print(my_list[:4])
+print(my_list[:])
+List1=[20,30,40,50]
+List1.insert(1,10)
+print("inserted elements in List1",List1)
+List1.sort()
+print("sorted elements in the list",List1)
+List1.reverse()
+print("reversed elements in the list",List1.pop(3))
+print("reversed elements in the list",List1)
+print("largest element in the list",max(List1))
+print("smallest element in the list",min(List1))
