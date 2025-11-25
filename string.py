@@ -1,13 +1,10 @@
-str1 = "Hello"
-str2 = " Hello"
+fname ="sai teja"
+iname ="karanam"
 
-print(str1 is str2)
-print(str1 is not str2)
-print(str1 * 3)
-print(str1 + str2)
-print(str1[4])
-print(str1[2:4])
-print('w' in str1)
-print('wo' not in str2)
-print(r'Hello\n world')
-print("The string str1 : %s" % (str1))  
+print("string concatenation:",fname+iname)
+print("fname*4:",fname*4)
+print("s is present in fname:",'s'in fname)
+print("s  is present in fname:",'s'in fname)
+print("slicing of fname:",fname[5:7])
+print("s is not present in fname:",'s'not in iname)
+   
